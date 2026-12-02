@@ -1,4 +1,4 @@
-module github.com/ant-libs-go/http
+module github.com/justseemore/http
 
 go 1.14
 
